@@ -1,8 +1,8 @@
 # Kagero: Deception II - Русский перевод (PS1, SLUS-00677)
+[![Telegram](https://img.shields.io/badge/Telegram-zmei39__ru-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zmei39_ru)
 
 Фанатский перевод **Kagero: Deception II** для PlayStation 1 (NTSC-U, `SLUS-00677`) на русский язык со сквозной сверкой по японскому оригиналу **Kagero: Kokumeikan Shinshou** (`SLPS-01421`).
 
-- **Автор релиза:** `zmei39`
 - **Актуальная версия:** `v1.0`
 - **Формат:** бинарный патч `xdelta3` (образ игры в репозиторий не включен)
 
