@@ -3,21 +3,27 @@
 
 Фанатский перевод **Kagero: Deception II** для PlayStation 1 (NTSC-U, `SLUS-00677`) на русский язык со сквозной сверкой по японскому оригиналу **Kagero: Kokumeikan Shinshou** (`SLPS-01421`).
 
-- **Актуальная версия:** `v1.0`
+- **Актуальная версия:** `v1.1`
 - **Формат:** бинарный патч `xdelta3` (образ игры в репозиторий не включен)
 
-> Скачать готовый архив с патчем (`Kagero_Deception_II_SLUS-00677_RU_v1.0.zip`: `.xdelta`, `.cue`, `CHECKSUMS.txt`, `README.txt`) можно в разделе [Releases](https://github.com/zmei39/kagero-deception-2-rus/releases).
+> Скачать готовый архив с патчем (`Kagero_Deception_II_SLUS-00677_RU_v1.1.zip`: `.xdelta`, `.cue`, `CHECKSUMS.txt`, `README.txt`) можно в разделе [Releases](https://github.com/zmei39/kagero-deception-2-rus/releases).
 
----
-
-## Скриншоты
+## Скриншоты (v1.1)
 
 | | |
 | :---: | :---: |
-| ![Титульный экран](screenshots/01_title.png) | ![Сюжетный диалог](screenshots/02_dialogue.png) |
-| ![Меню главы](screenshots/03_hub_menu.png) | ![Досье врагов](screenshots/04_enemy_dossier.png) |
-| ![Набор ловушек](screenshots/05_traps_setup.png) | ![Расстановка ловушек](screenshots/06_trap_placement.png) |
-| ![Итоги миссии](screenshots/07_mission_results.png) | ![Ввод имени на кириллице](screenshots/08_name_input.png) |
+| ![Сюжетный диалог](screenshots/01_dialogue.png) | ![Набор ловушек](screenshots/02_traps_setup.png) |
+| ![Рейтинг ловушек](screenshots/03_traps_rating.png) | ![Ввод имени на кириллице](screenshots/04_name_input.png) |
+
+---
+
+## Что сделано в v1.1
+
+Полная переработка всех игровых шрифтов и графического интерфейса в нативном консольном стиле PS1 (без системных шрифтов Windows):
+
+- **Шрифты:** все 4 базовых TIM-шрифта переведены на четкие индексированные 4bpp пиксельные атласы с родной палитрой CLUT.
+- **Графика интерфейса:** перерисованы все 183 графических TIM-спрайта в 20 файлах (заголовки меню, баннеры, экраны загрузки и мелкие плашки), поправлены мелкие огрехи верстки и сокращения на кнопках.
+- **Совместимость и проверка:** все сохранения (Memory Card) от версии `v1.0` полностью совместимы. Пройдены полная 6-ступенчатая верификация образа (EDC/ECC, RAM, VRAM-коллизии = 0) и тестирование в DuckStation.
 
 ---
 
@@ -37,7 +43,7 @@
 
 ## Контрольные суммы и требуемый образ
 
-Патч собран строго под чистый эталонный дамп **Redump** американской версии (`SLUS-00677`). На образах с пиратскими переводами, обрезанными треками или чужими модификациями патч не сработает.
+Основной патч собран строго под чистый эталонный дамп **Redump** американской версии (`SLUS-00677`). На образах с пиратскими переводами, обрезанными треками или чужими модификациями он не сработает. Если у вас уже собран образ версии `v1.0`, можно обновиться до `v1.1` через отдельный апдейт-патч из того же архива.
 
 ### Исходный образ (US Redump, без изменений)
 
@@ -48,23 +54,32 @@
 | MD5 | `b6c7990b772495f3fd021009adc6be3d` |
 | SHA-256 | `8faef597a2560b37edaf5aecd2e8cbebc98472770fb750530eedb5330a25c261` |
 
-### Файл патча
+### Основной файл патча (на чистый Redump)
 
 | Параметр | Значение |
 |---|---|
-| Имя файла | `Kagero_Deception_II_SLUS-00677_RU_v1.0.xdelta` |
-| Размер | `885 328` байт |
-| MD5 | `f005bfe4ced5d53938024eafecc77b0c` |
-| SHA-256 | `487d3c9c02eb8e725763edee5c5c037d2f9982ce73a4ab66ccf15223c32786e8` |
+| Имя файла | `Kagero_Deception_II_SLUS-00677_RU_v1.1.xdelta` |
+| Размер | `351 564` байт |
+| MD5 | `18223b1b904ed7e56378ebf0825a026a` |
+| SHA-256 | `d9ff37d76e3c788a6724bc112db85c18974b63c116e0c2af28a3d89f4a3397d0` |
 
-### Итоговый образ после патча (v1.0)
+### Апдейт-патч (обновление с v1.0 до v1.1)
+
+| Параметр | Значение |
+|---|---|
+| Имя файла | `Kagero_Deception_II_SLUS-00677_RU_v1.0_to_v1.1.xdelta` |
+| Размер | `112 846` байт |
+| MD5 | `acbbc738671f3639a163e6d0dc45fa80` |
+| SHA-256 | `c387ff789cc4d9c399dc7657021fe246e6f5151224c291305ee708e7890b9497` |
+
+### Итоговый образ после патча (v1.1)
 
 | Параметр | Значение |
 |---|---|
 | Имя файла | `Kagero - Deception II (USA) (RU).bin` |
 | Размер | `491 518 608` байт (208 979 секторов) |
-| MD5 | `8898d4084be0a38287adfe5803b91c5f` |
-| SHA-256 | `482b922c69faa0697a38e2679ed0e5913b6d8d6a851725879f85634a2714b680` |
+| MD5 | `25c0eac0ff5389c23212687b1100d6bf` |
+| SHA-256 | `a66084047a91cb43bc0470f59a9bc417a7135e699d2c34a8c07b7baf5ca418f2` |
 
 ---
 
@@ -72,21 +87,27 @@
 
 ### Способ 1: через Delta Patcher (Windows, с интерфейсом)
 
-1. Скачайте из раздела [Releases](https://github.com/zmei39/kagero-deception-2-rus/releases) архив `Kagero_Deception_II_SLUS-00677_RU_v1.0.zip` и распакуйте его в удобную папку.
+1. Скачайте из раздела [Releases](https://github.com/zmei39/kagero-deception-2-rus/releases) архив `Kagero_Deception_II_SLUS-00677_RU_v1.1.zip` и распакуйте его в удобную папку.
 2. Скачайте и запустите **Delta Patcher**.
 3. Нажмите на иконку шестеренки (настройки) и обязательно включите **Backup original file**, чтобы не перезаписать оригинальный образ.
-4. В поле **Original file** укажите чистый `Kagero - Deception II (USA).bin`.
-5. В поле **XDelta patch** укажите `Kagero_Deception_II_SLUS-00677_RU_v1.0.xdelta`.
+4. В поле **Original file** укажите чистый `Kagero - Deception II (USA).bin` (или уже пропатченный образ `v1.0`, если обновляетесь с него).
+5. В поле **XDelta patch** укажите `Kagero_Deception_II_SLUS-00677_RU_v1.1.xdelta` (либо `Kagero_Deception_II_SLUS-00677_RU_v1.0_to_v1.1.xdelta` для обновления с `v1.0`).
 6. Нажмите **Apply patch** и дождитесь завершения.
-7. Переименуйте пропатченный `.bin` ровно так, как прописано внутри `.cue`: `Kagero - Deception II (USA) (RU).bin`, и положите оба файла в одну папку.
+7. Убедитесь, что пропатченный `.bin` называется ровно так, как прописано внутри `.cue`: `Kagero - Deception II (USA) (RU).bin`, и положите оба файла в одну папку.
 8. Запускайте игру в эмуляторе (например, DuckStation) через файл `.cue`.
 
 ### Способ 2: через консоль (`xdelta3`)
 
-Распакуйте архив, положите исходный `.bin` и файл патча в одну папку и выполните команду:
+Для установки на чистый образ Redump:
 
 ```bash
-xdelta3 -d -s "Kagero - Deception II (USA).bin" "Kagero_Deception_II_SLUS-00677_RU_v1.0.xdelta" "Kagero - Deception II (USA) (RU).bin"
+xdelta3 -d -s "Kagero - Deception II (USA).bin" "Kagero_Deception_II_SLUS-00677_RU_v1.1.xdelta" "Kagero - Deception II (USA) (RU).bin"
+```
+
+Для обновления существующего образа версии `v1.0` до `v1.1`:
+
+```bash
+xdelta3 -d -s "Kagero - Deception II (USA) (RU)_v1.0.bin" "Kagero_Deception_II_SLUS-00677_RU_v1.0_to_v1.1.xdelta" "Kagero - Deception II (USA) (RU).bin"
 ```
 
 Положите рядом файл `Kagero - Deception II (USA) (RU).cue` и при желании сверьте контрольные суммы с таблицей выше или файлом `CHECKSUMS.txt`.
